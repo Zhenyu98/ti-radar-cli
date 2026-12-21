@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://github.com/Zhenyu98/ti-radar-cli/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Zhenyu98/ti-radar-cli?style=for-the-badge&logo=github"></a>
-  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge"></a>
+  <a href="LICENSE"><img alt="MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-red.svg?style=for-the-badge"></a>
   <a href="https://www.python.org/"><img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white"></a>
 </p>
 
@@ -203,7 +203,7 @@ manifest verdict 通过，raw bin 大于最小阈值，received packets 大于 0
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+本项目采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。除 Anthropic 及第 2 条列明的其他主体外，使用者享有与 MIT 许可证类似的权限。
 
 ## Star History
 
